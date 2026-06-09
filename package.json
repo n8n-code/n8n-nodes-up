@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-up",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Up API gives you programmatic access to your balances and",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-up",

@@ -55,12 +55,12 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Accounts | GET List accounts |
-| Categories | GET List categories, PATCH Categorize transaction |
-| Tags | GET List tags, DELETE Remove tags from transaction, POST Add tags to transaction |
-| Transactions | GET List transactions by account, GET List transactions |
-| Utility Endpoints | GET Ping |
-| Webhooks | GET List webhooks, POST Create webhook, DELETE Delete webhook, GET List webhook logs, POST Ping webhook |
+| Accounts | Get list accounts |
+| Categories | Get list categories, Patch categorize transaction |
+| Tags | Get list tags, Delete remove tags from transaction, Post add tags to transaction |
+| Transactions | Get list transactions by account, Get list transactions |
+| Utility Endpoints | Get ping |
+| Webhooks | Get list webhooks, Post create webhook, Delete webhook, Get list webhook logs, Post ping webhook |
 
 ---
 
